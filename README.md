@@ -18,17 +18,19 @@ To predict future sales trends and identify specific profit-draining areas (e.g.
 
 ## 📷 Dashboard Snapshots
 ### Main Dashboard (Sales & Forecasting)
-![Main Dashboard](dashboard/dashboard_main.png)
+![Main Dashboard](Superstore%20Analysis/3_Dashboard/Dashboard.PNG)
 
 ### AI Insights Page
-![AI Insights](dashboard/dashboard_ai.png)
+![AI Insights](Superstore%20Analysis/3_Dashboard/Dashboard2.PNG)
 
 ## 🧠 Machine Learning Results
 * **Sales Prediction (Regression):** Random Forest Regressor outperformed Linear Regression with a lower RMSE ($677).
 * **Time Series Forecasting:** Facebook Prophet successfully captured weekly seasonality and produced a 365-day forward-looking trend.
 
-## 🚀 How to Run
-1.  Clone the repository.
-2.  Install dependencies: `pip install pandas scikit-learn prophet openai`.
-3.  Run the notebooks in the `notebooks/` folder.
-4.  Open `dashboard/Superstore.pbix` in Power BI Desktop.
+## Review or reproduce
+
+1. Start with the dashboard screenshots above. To explore interactively, open [Superstore.pbix](Superstore%20Analysis/3_Dashboard/Superstore.pbix) in Power BI Desktop. Update its data source paths if prompted.
+2. Open the [analysis notebook](Superstore%20Analysis/1_Notebook/Superstore_Project.ipynb) in Jupyter or Colab. Use the [checked-in data directory](Superstore%20Analysis/2_Data) for the source CSV and existing output files. Update notebook paths for your environment.
+3. Install the libraries imported by the notebook before rerunning it. The [saved AI summary](Superstore%20Analysis/2_Data/ai_insights.txt) is available to review without running model calls.
+
+The profit and forecast figures refer to this sample dataset. The forecast is a modeled projection.
